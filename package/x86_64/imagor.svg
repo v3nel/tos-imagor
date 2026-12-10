@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>imagor</title>
+  <rect x="48" y="48" width="416" height="416" rx="96" fill="#4338CA"/>
+  <rect x="120" y="136" width="272" height="208" rx="22" fill="#EEF2FF"/>
+  <circle cx="204" cy="208" r="26" fill="#818CF8"/>
+  <path d="M132 330l92-84 60 52 40-36 68 68" stroke="#4338CA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 372h52M108 372v-52M404 148h-52M404 148v52" stroke="#C7D2FE" stroke-width="14" stroke-linecap="round"/>
+</svg>

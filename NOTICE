@@ -1,0 +1,16 @@
+This repository packages imagor for TerraMaster TOS 7. The packaging itself —
+Compose templates, language file, icon, build scripts and README — is
+Copyright (c) 2026 Venel and is distributed under the MIT License in the file
+LICENSE.
+
+imagor, the application this package installs, is Copyright imagor contributors
+and is distributed under the Apache-2.0 license:
+https://github.com/cshum/imagor/blob/master/LICENSE
+
+This repository does not vendor the application. Each TOS package pulls
+shumc/imagor:1.10.7 from Docker Hub by a per-architecture SHA-256 digest
+recorded in image-lock.json.
+
+The icon in package/common/imagor.svg is an original mark drawn for this TOS
+listing. It is not the upstream imagor logo. It is covered by the MIT
+License of this repository.

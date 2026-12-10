@@ -1,0 +1,31 @@
+{
+  "app_id": "imagor",
+  "repository": "shumc/imagor",
+  "tag": "1.10.7",
+  "version": "1.10.7",
+  "revision": "",
+  "license": "Apache-2.0",
+  "copyright": "Copyright imagor contributors",
+  "support_url": "https://github.com/cshum/imagor/issues",
+  "user": "65534:65534",
+  "ui": true,
+  "healthcheck": true,
+  "host_ports": [
+    18104
+  ],
+  "container_port": 8000,
+  "index_digest": "sha256:ba4f0c7f3e7ed6090a601a94d27a54ab92d87ba2f28285985b3aebf31c535d66",
+  "resolved_on": "2026-12-10",
+  "registry": "https://registry-1.docker.io/v2/shumc/imagor/manifests/1.10.7",
+  "notes": "Each TOS package pins the architecture-specific OCI image manifest, not the multi-arch index. The image runs as user nobody (65534) and ships curl, used by the healthcheck. Without IMAGOR_SECRET and without IMAGOR_UNSAFE the server starts but refuses every image request with 403 (verified), so the package is inert and safe until the administrator sets a secret; IMAGOR_UNSAFE is never set. Images are read from the mounted folder through the file loader (FILE_LOADER_BASE_DIR; the env names of the loaders carry no IMAGOR_ prefix, verified) and the HTTP loader is disabled (HTTP_LOADER_DISABLE=1) so a signed URL cannot make the server fetch remote addresses.",
+  "platforms": {
+    "x86_64": {
+      "oci_architecture": "amd64",
+      "manifest_digest": "sha256:0332668c3f7d1012007954cd1291f1e120332a10ebd334ba84b3bb93db750c15"
+    },
+    "aarch64": {
+      "oci_architecture": "arm64",
+      "manifest_digest": "sha256:3f8eef9dfcde287bb09ddec03883624e23fbd3e5d1df1bd6e989e7090710d615"
+    }
+  }
+}

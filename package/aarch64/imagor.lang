@@ -1,0 +1,181 @@
+[zh-cn]
+name = "imagor"
+auth = "Venel"
+descript = "imagor 是基于 libvips 的快速、安全的图像处理服务器：通过签名 URL 按需缩放、裁剪和滤镜处理图片，源图片读取自 NAS 上的文件夹。 开源软件，采用 Apache-2.0 许可证。 支持： https://github.com/cshum/imagor/issues"
+release_note = "1. 首次提供 imagor 1.10.7 的 TOS 7 软件包，镜像已用 SHA-256 固定。</br>2. 网页界面：http://<NAS-IP>:18104"
+important = "使用前请在 Compose 中把 IMAGOR_SECRET 设为较长的随机值：没有它，所有图像请求都会返回 403。切勿启用 IMAGOR_UNSAFE。源图片请放入 images 文件夹。 网页界面：http://<NAS-IP>:18104 需要 DockerEngine。以非 root 用户（UID 65534）运行。 Copyright (c) imagor contributors."
+
+[zh-hk]
+name = "imagor"
+auth = "Venel"
+descript = "imagor 是基於 libvips 的快速、安全的圖像處理伺服器：透過簽名 URL 按需縮放、裁剪和套用濾鏡，來源圖片讀取自 NAS 上的資料夾。 開源軟件，採用 Apache-2.0 授權條款。 支援： https://github.com/cshum/imagor/issues"
+release_note = "1. 首次提供 imagor 1.10.7 的 TOS 7 軟件包，映像已以 SHA-256 固定。</br>2. 網頁介面：http://<NAS-IP>:18104"
+important = "使用前請在 Compose 中把 IMAGOR_SECRET 設為較長的隨機值：沒有它，所有圖像請求都會返回 403。切勿啟用 IMAGOR_UNSAFE。來源圖片請放入 images 資料夾。 網頁介面：http://<NAS-IP>:18104 需要 DockerEngine。以非 root 使用者（UID 65534）執行。 Copyright (c) imagor contributors."
+
+[en-us]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Open source software, Apache-2.0 license. Support: https://github.com/cshum/imagor/issues"
+release_note = "1. First TOS 7 package of imagor 1.10.7, image pinned by SHA-256.</br>2. Web interface: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Web interface: http://<NAS-IP>:18104 Requires DockerEngine. Runs as non-root user 65534. Copyright (c) imagor contributors."
+
+[ko-kr]
+name = "imagor"
+auth = "Venel"
+descript = "imagor는 libvips 기반의 빠르고 안전한 이미지 처리 서버로, 서명된 URL로 필요할 때 이미지를 크기 조정, 자르기, 필터 적용합니다. 원본 이미지는 NAS 폴더에서 읽습니다. 오픈 소스 소프트웨어, Apache-2.0 라이선스. 지원: https://github.com/cshum/imagor/issues"
+release_note = "1. imagor 1.10.7의 첫 TOS 7 패키지이며 이미지는 SHA-256으로 고정되어 있습니다.</br>2. 웹 인터페이스: http://<NAS-IP>:18104"
+important = "사용 전에 Compose의 IMAGOR_SECRET을 긴 임의 값으로 설정하세요. 없으면 모든 이미지 요청이 403을 반환합니다. IMAGOR_UNSAFE는 절대 켜지 마세요. 원본 이미지는 images 폴더에 넣으세요. 웹 인터페이스: http://<NAS-IP>:18104 DockerEngine이 필요합니다. root가 아닌 사용자(UID 65534)로 실행됩니다. Copyright (c) imagor contributors."
+
+[ja-jp]
+name = "imagor"
+auth = "Venel"
+descript = "imagor は、libvips を使った高速で安全な画像処理サーバーです。署名付き URL で、リサイズ、トリミング、フィルターをその場で適用します。元画像は NAS のフォルダーから読み込みます。 オープンソースソフトウェア、Apache-2.0 ライセンス。 サポート： https://github.com/cshum/imagor/issues"
+release_note = "1. imagor 1.10.7 の最初の TOS 7 パッケージです。イメージは SHA-256 で固定されています。</br>2. Web インターフェース：http://<NAS-IP>:18104"
+important = "使用前に Compose の IMAGOR_SECRET を長いランダムな値に設定してください。ないとすべての画像リクエストが 403 を返します。IMAGOR_UNSAFE は有効にしないでください。元画像は images フォルダーに置きます。 Web インターフェース：http://<NAS-IP>:18104 DockerEngine が必要です。非 root ユーザー（UID 65534）で実行されます。 Copyright (c) imagor contributors."
+
+[de-de]
+name = "imagor"
+auth = "Venel"
+descript = "imagor ist ein schneller, sicherer Bildverarbeitungsserver auf Basis von libvips: Bilder werden über signierte URLs bei Bedarf skaliert, zugeschnitten und gefiltert. Die Quellbilder liegen in einem Ordner auf Ihrem NAS. Open-Source-Software, Lizenz Apache-2.0. Support: https://github.com/cshum/imagor/issues"
+release_note = "1. Erstes TOS-7-Paket für imagor 1.10.7, Image per SHA-256 fixiert.</br>2. Weboberfläche: http://<NAS-IP>:18104"
+important = "Setzen Sie vor der Nutzung IMAGOR_SECRET im Compose auf einen langen Zufallswert: Ohne ihn liefert jede Bildanfrage 403. Aktivieren Sie niemals IMAGOR_UNSAFE. Quellbilder gehören in den Ordner images. Weboberfläche: http://<NAS-IP>:18104 Benötigt DockerEngine. Läuft als Nicht-root-Benutzer 65534. Copyright (c) imagor contributors."
+
+[fr-fr]
+name = "imagor"
+auth = "Venel"
+descript = "imagor est un serveur de traitement d'images rapide et sûr, basé sur libvips : redimensionnement, recadrage et filtres à la demande via des URL signées. Il lit les images sources dans un dossier de votre NAS. Logiciel libre, licence Apache-2.0. Assistance : https://github.com/cshum/imagor/issues"
+release_note = "1. Premier paquet TOS 7 de imagor 1.10.7, image épinglée par SHA-256.</br>2. Interface web : http://<NAS-IP>:18104"
+important = "Avant usage, définissez IMAGOR_SECRET dans le Compose avec une longue valeur aléatoire : sans lui, toute requête d'image renvoie 403. N'activez jamais IMAGOR_UNSAFE. Placez les images sources dans le dossier images. Interface web : http://<NAS-IP>:18104 Nécessite DockerEngine. Fonctionne avec l'utilisateur non root 65534. Copyright (c) imagor contributors."
+
+[it-it]
+name = "imagor"
+auth = "Venel"
+descript = "imagor è un server di elaborazione immagini veloce e sicuro basato su libvips: ridimensiona, ritaglia e filtra le immagini on demand tramite URL firmati. Legge le immagini sorgente da una cartella del tuo NAS. Software open source, licenza Apache-2.0. Supporto: https://github.com/cshum/imagor/issues"
+release_note = "1. Primo pacchetto TOS 7 di imagor 1.10.7, immagine fissata con SHA-256.</br>2. Interfaccia web: http://<NAS-IP>:18104"
+important = "Prima dell'uso imposta IMAGOR_SECRET nel Compose con un valore casuale lungo: senza di esso ogni richiesta di immagine restituisce 403. Non abilitare mai IMAGOR_UNSAFE. Metti le immagini sorgente nella cartella images. Interfaccia web: http://<NAS-IP>:18104 Richiede DockerEngine. Viene eseguito come utente non root 65534. Copyright (c) imagor contributors."
+
+[es-es]
+name = "imagor"
+auth = "Venel"
+descript = "imagor es un servidor de procesamiento de imágenes rápido y seguro basado en libvips: redimensiona, recorta y filtra imágenes bajo demanda mediante URL firmadas. Lee las imágenes de origen de una carpeta de tu NAS. Software de código abierto, licencia Apache-2.0. Soporte: https://github.com/cshum/imagor/issues"
+release_note = "1. Primer paquete TOS 7 de imagor 1.10.7, imagen fijada con SHA-256.</br>2. Interfaz web: http://<NAS-IP>:18104"
+important = "Antes de usarlo, define IMAGOR_SECRET en el Compose con un valor aleatorio largo: sin él, toda petición de imagen devuelve 403. No actives nunca IMAGOR_UNSAFE. Pon las imágenes de origen en la carpeta images. Interfaz web: http://<NAS-IP>:18104 Requiere DockerEngine. Se ejecuta como usuario no root 65534. Copyright (c) imagor contributors."
+
+[hu-hu]
+name = "imagor"
+auth = "Venel"
+descript = "Az imagor gyors, biztonságos, libvips alapú képfeldolgozó kiszolgáló: aláírt URL-ekkel igény szerint átméretez, vág és szűr képeket. A forrásképeket a NAS egy mappájából olvassa. Nyílt forráskódú szoftver, Apache-2.0 licenc. Támogatás: https://github.com/cshum/imagor/issues"
+release_note = "1. A(z) imagor 1.10.7 első TOS 7 csomagja, a kép SHA-256 azonosítóval rögzítve.</br>2. Webes felület: http://<NAS-IP>:18104"
+important = "Használat előtt állítson be a Compose-ban hosszú, véletlen IMAGOR_SECRET értéket: nélküle minden képkérés 403-at ad. Ne kapcsolja be az IMAGOR_UNSAFE-et. A forrásképeket az images mappába tegye. Webes felület: http://<NAS-IP>:18104 DockerEngine szükséges. Nem root felhasználóként (65534) fut. Copyright (c) imagor contributors."
+
+[pl-pl]
+name = "imagor"
+auth = "Venel"
+descript = "imagor to szybki, bezpieczny serwer przetwarzania obrazów oparty na libvips: na żądanie skaluje, przycina i filtruje obrazy przez podpisane adresy URL. Obrazy źródłowe czyta z folderu na NAS. Oprogramowanie open source, licencja Apache-2.0. Wsparcie: https://github.com/cshum/imagor/issues"
+release_note = "1. Pierwszy pakiet TOS 7 dla imagor 1.10.7, obraz przypięty przez SHA-256.</br>2. Interfejs WWW: http://<NAS-IP>:18104"
+important = "Przed użyciem ustaw w Compose długą, losową wartość IMAGOR_SECRET: bez niej każde żądanie obrazu zwraca 403. Nigdy nie włączaj IMAGOR_UNSAFE. Obrazy źródłowe umieść w folderze images. Interfejs WWW: http://<NAS-IP>:18104 Wymaga DockerEngine. Działa jako użytkownik inny niż root (65534). Copyright (c) imagor contributors."
+
+[tr-tr]
+name = "imagor"
+auth = "Venel"
+descript = "imagor, libvips tabanlı hızlı ve güvenli bir görüntü işleme sunucusudur: imzalı URL'lerle görüntüleri isteğe bağlı olarak yeniden boyutlandırır, kırpar ve filtreler. Kaynak görüntüleri NAS'taki bir klasörden okur. Açık kaynak yazılım, Apache-2.0 lisansı. Destek: https://github.com/cshum/imagor/issues"
+release_note = "1. imagor 1.10.7 için ilk TOS 7 paketi; imaj SHA-256 ile sabitlenmiştir.</br>2. Web arayüzü: http://<NAS-IP>:18104"
+important = "Kullanmadan önce Compose'daki IMAGOR_SECRET değerini uzun rastgele bir değere ayarlayın: o olmadan her görüntü isteği 403 döndürür. IMAGOR_UNSAFE'i asla etkinleştirmeyin. Kaynak görüntüleri images klasörüne koyun. Web arayüzü: http://<NAS-IP>:18104 DockerEngine gerekir. Root olmayan kullanıcıyla (65534) çalışır. Copyright (c) imagor contributors."
+
+[ru-ru]
+name = "imagor"
+auth = "Venel"
+descript = "imagor — быстрый и безопасный сервер обработки изображений на базе libvips: по запросу изменяет размер, обрезает и фильтрует картинки через подписанные URL. Исходные изображения читает из папки на NAS. Программное обеспечение с открытым исходным кодом, лицензия Apache-2.0. Поддержка: https://github.com/cshum/imagor/issues"
+release_note = "1. Первый пакет TOS 7 для imagor 1.10.7, образ закреплён по SHA-256.</br>2. Веб-интерфейс: http://<NAS-IP>:18104"
+important = "Перед использованием задайте в Compose длинное случайное значение IMAGOR_SECRET: без него любой запрос изображения возвращает 403. Никогда не включайте IMAGOR_UNSAFE. Исходные изображения кладите в папку images. Веб-интерфейс: http://<NAS-IP>:18104 Требуется DockerEngine. Работает от пользователя без прав root (65534). Copyright (c) imagor contributors."
+
+[pt-pt]
+name = "imagor"
+auth = "Venel"
+descript = "O imagor é um servidor de processamento de imagens rápido e seguro, baseado no libvips: redimensiona, recorta e filtra imagens a pedido através de URL assinados. Lê as imagens de origem de uma pasta do seu NAS. Software de código aberto, licença Apache-2.0. Suporte: https://github.com/cshum/imagor/issues"
+release_note = "1. Primeiro pacote TOS 7 de imagor 1.10.7, imagem fixada por SHA-256.</br>2. Interface web: http://<NAS-IP>:18104"
+important = "Antes de usar, defina IMAGOR_SECRET no Compose com um valor aleatório longo: sem ele, qualquer pedido de imagem devolve 403. Nunca ative IMAGOR_UNSAFE. Coloque as imagens de origem na pasta images. Interface web: http://<NAS-IP>:18104 Requer DockerEngine. Executa-se como utilizador não root (65534). Copyright (c) imagor contributors."
+
+[cs-cz]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Open source software, licence Apache-2.0. Podpora: https://github.com/cshum/imagor/issues"
+release_note = "1. První balíček TOS 7 pro imagor 1.10.7, image je připnut pomocí SHA-256.</br>2. Webové rozhraní: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Webové rozhraní: http://<NAS-IP>:18104 Vyžaduje DockerEngine. Běží pod uživatelem bez práv root (65534). Copyright (c) imagor contributors."
+
+[da-dk]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Open source-software, licens Apache-2.0. Support: https://github.com/cshum/imagor/issues"
+release_note = "1. Første TOS 7-pakke til imagor 1.10.7, image fastlåst med SHA-256.</br>2. Webgrænseflade: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Webgrænseflade: http://<NAS-IP>:18104 Kræver DockerEngine. Kører som bruger uden root (65534). Copyright (c) imagor contributors."
+
+[nl-nl]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Opensourcesoftware, licentie Apache-2.0. Ondersteuning: https://github.com/cshum/imagor/issues"
+release_note = "1. Eerste TOS 7-pakket van imagor 1.10.7, image vastgezet met SHA-256.</br>2. Webinterface: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Webinterface: http://<NAS-IP>:18104 Vereist DockerEngine. Draait als gebruiker zonder root (65534). Copyright (c) imagor contributors."
+
+[nb-no]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Åpen kildekode, lisens Apache-2.0. Støtte: https://github.com/cshum/imagor/issues"
+release_note = "1. Første TOS 7-pakke for imagor 1.10.7, imaget er festet med SHA-256.</br>2. Nettgrensesnitt: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Nettgrensesnitt: http://<NAS-IP>:18104 Krever DockerEngine. Kjører som bruker uten root (65534). Copyright (c) imagor contributors."
+
+[sv-se]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Programvara med öppen källkod, licens Apache-2.0. Support: https://github.com/cshum/imagor/issues"
+release_note = "1. Första TOS 7-paketet för imagor 1.10.7, avbilden är fastlåst med SHA-256.</br>2. Webbgränssnitt: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Webbgränssnitt: http://<NAS-IP>:18104 Kräver DockerEngine. Körs som icke-root-användare (65534). Copyright (c) imagor contributors."
+
+[el-gr]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Λογισμικό ανοικτού κώδικα, άδεια Apache-2.0. Υποστήριξη: https://github.com/cshum/imagor/issues"
+release_note = "1. Πρώτο πακέτο TOS 7 για το imagor 1.10.7, η εικόνα είναι καρφωμένη με SHA-256.</br>2. Διεπαφή ιστού: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Διεπαφή ιστού: http://<NAS-IP>:18104 Απαιτεί DockerEngine. Εκτελείται ως χρήστης χωρίς root (65534). Copyright (c) imagor contributors."
+
+[ro-ro]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Software open source, licență Apache-2.0. Asistență: https://github.com/cshum/imagor/issues"
+release_note = "1. Primul pachet TOS 7 pentru imagor 1.10.7, imaginea este fixată prin SHA-256.</br>2. Interfață web: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Interfață web: http://<NAS-IP>:18104 Necesită DockerEngine. Rulează ca utilizator non-root (65534). Copyright (c) imagor contributors."
+
+[th-th]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. ซอฟต์แวร์โอเพนซอร์ส ใบอนุญาต Apache-2.0 การสนับสนุน: https://github.com/cshum/imagor/issues"
+release_note = "1. แพ็กเกจ TOS 7 รุ่นแรกของ imagor 1.10.7 อิมเมจถูกตรึงด้วย SHA-256</br>2. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. เว็บอินเทอร์เฟซ: http://<NAS-IP>:18104 ต้องใช้ DockerEngine ทำงานด้วยผู้ใช้ที่ไม่ใช่ root (UID 65534) Copyright (c) imagor contributors."
+
+[vi-vn]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Phần mềm mã nguồn mở, giấy phép Apache-2.0. Hỗ trợ: https://github.com/cshum/imagor/issues"
+release_note = "1. Gói TOS 7 đầu tiên của imagor 1.10.7, image được cố định bằng SHA-256.</br>2. Giao diện web: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Giao diện web: http://<NAS-IP>:18104 Yêu cầu DockerEngine. Chạy bằng người dùng không phải root (65534). Copyright (c) imagor contributors."
+
+[id-id]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. Perangkat lunak sumber terbuka, lisensi Apache-2.0. Dukungan: https://github.com/cshum/imagor/issues"
+release_note = "1. Paket TOS 7 pertama untuk imagor 1.10.7, image dikunci dengan SHA-256.</br>2. Antarmuka web: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. Antarmuka web: http://<NAS-IP>:18104 Memerlukan DockerEngine. Berjalan sebagai pengguna non-root (65534). Copyright (c) imagor contributors."
+
+[ar-sa]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. برنامج مفتوح المصدر بترخيص Apache-2.0. الدعم: https://github.com/cshum/imagor/issues"
+release_note = "1. أول حزمة TOS 7 لـ imagor 1.10.7، والصورة مثبّتة بـ SHA-256.</br>2. واجهة الويب: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. واجهة الويب: http://<NAS-IP>:18104 يتطلب DockerEngine. يعمل بمستخدم غير root (65534). Copyright (c) imagor contributors."
+
+[he-il]
+name = "imagor"
+auth = "Venel"
+descript = "imagor is a fast, secure image processing server built on libvips: resize, crop and filter images on demand through signed URLs. It reads source images from a folder on your NAS. תוכנה בקוד פתוח, רישיון Apache-2.0. תמיכה: https://github.com/cshum/imagor/issues"
+release_note = "1. חבילת TOS 7 ראשונה של imagor 1.10.7, התמונה מקובעת באמצעות SHA-256.</br>2. ממשק אינטרנט: http://<NAS-IP>:18104"
+important = "Set IMAGOR_SECRET in the Compose to a long random value before use: without it every image request returns 403. Never enable IMAGOR_UNSAFE. Put source images in the images folder. ממשק אינטרנט: http://<NAS-IP>:18104 דורש DockerEngine. פועל כמשתמש שאינו root (65534). Copyright (c) imagor contributors."

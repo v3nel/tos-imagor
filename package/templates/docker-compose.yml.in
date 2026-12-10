@@ -1,0 +1,51 @@
+# imagor for TOS 7. Fast image processing server (resize, crop, filters) built on libvips.
+# It is an API: requests are URLs signed with a secret. Without IMAGOR_SECRET every
+# image request returns 403, so nothing can be processed until you set one.
+# Set IMAGOR_SECRET to a long random value (for example the output of: openssl rand -hex 32),
+# then recreate the container. Never set IMAGOR_UNSAFE: it accepts unsigned URLs.
+# Source images are read, read-only, from ./images in the application data folder.
+# Timezone is not set. Chapter 9: the container reads the NAS host timezone.
+# Guide chapter 9: no comments inside the volumes or ports sequences.
+
+version: "3.8"
+
+services:
+  imagor:
+    image: @IMAGE_REF@
+    container_name: imagor
+    restart: unless-stopped
+    user: "65534:65534"
+    ports:
+      - "18104:8000"
+    volumes:
+      - ./images:/data:ro
+    environment:
+      - PORT=8000
+      - IMAGOR_SECRET=
+      - FILE_LOADER_BASE_DIR=/data
+      - HTTP_LOADER_DISABLE=1
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:8000/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18104
+    protocol: http
