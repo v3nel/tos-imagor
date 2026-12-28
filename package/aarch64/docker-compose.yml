@@ -11,7 +11,7 @@ version: "3.8"
 
 services:
   imagor:
-    image: shumc/imagor:1.10.7@sha256:3f8eef9dfcde287bb09ddec03883624e23fbd3e5d1df1bd6e989e7090710d615
+    image: shumc/imagor:1.11.0@sha256:490d20cb1b7ea7e7864b032363e0410a8b2fc365707aff1cdd5f2e767e125661
     container_name: imagor
     restart: unless-stopped
     init: true
