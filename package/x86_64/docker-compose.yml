@@ -14,14 +14,15 @@ services:
     image: shumc/imagor:1.10.7@sha256:0332668c3f7d1012007954cd1291f1e120332a10ebd334ba84b3bb93db750c15
     container_name: imagor
     restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
     user: "65534:65534"
     ports:
       - "18104:8000"
     volumes:
-      - ./images:/data:ro
+      - /Volume1/DockerAppData/imagor/images:/data:ro
     environment:
       - PORT=8000
-      - IMAGOR_SECRET=
       - FILE_LOADER_BASE_DIR=/data
       - HTTP_LOADER_DISABLE=1
     cap_drop:
